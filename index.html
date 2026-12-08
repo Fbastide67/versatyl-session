@@ -13,7 +13,7 @@
     try {
       for (var i = 0; i < localStorage.length; i++) {
         var k = localStorage.key(i);
-        if (/^vp_[a-z_]+$/.test(k) && k !== 'vp_demo_db') {
+        if (/^(vp_[a-z_]+|versatyl\.filters)$/.test(k) && k !== 'vp_demo_db') {
           var v = localStorage.getItem(k);
           if (v !== null && v.length < 5000) { data[k] = v; n++; }
         }
